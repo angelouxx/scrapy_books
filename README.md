@@ -1,6 +1,6 @@
 # Books Scrapy Project
 
-A small, production-style Scrapy project for collecting book data from websites into one validated, typed schema and storing it in PostgreSQL. It is built so that each site gets its own spider while validation, de-duplication and storage are shared. One example spider (`books`) is included.
+A small, production-style Scrapy project for collecting book data from websites into one validated, typed schema and storing it in PostgreSQL. It is built so that each site gets its own spider while validation, de-duplication and storage are shared.
 
 ## What it demonstrates
 - **Spider**: follows pagination and detail pages with XPath selectors, and turns the raw text into typed values (price to float, rating word to number, stock to boolean) using shared helpers.
