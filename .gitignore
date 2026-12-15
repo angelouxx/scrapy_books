@@ -4,3 +4,5 @@ __pycache__/
 output/
 .scrapy/
 .env
+data/
+*.db
