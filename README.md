@@ -92,5 +92,4 @@ If a site changes its HTML, the affected selector returns nothing, the field bec
 | `bookscraper/pipelines.py` | Validation, de-duplication and PostgreSQL storage |
 | `tests/test_helpers.py` | Parsing helper tests |
 | `tests/test_pipelines.py` | Pipeline unit tests |
-| `tests/test_performance.py` | Shows validation cost is negligible next to network time |
 | `bookscraper/settings.py` | Throttling, retries, feeds |
